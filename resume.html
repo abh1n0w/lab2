@@ -3,110 +3,148 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Resume - Your Name</title>
+  <title>Resume - Abhinav Koovarthanan</title>
   <style>
     body {
-      font-family: Arial, sans-serif;
-      max-width: 760px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      max-width: 780px;
       margin: 40px auto;
       padding: 0 20px;
-      color: #222;
-      line-height: 1.5;
+      color: #1e293b;
+      background-color: #f8fafc;
+      line-height: 1.6;
+    }
+    .container {
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      overflow: hidden;
     }
     header {
-      border-bottom: 2px solid #222;
-      padding-bottom: 12px;
-      margin-bottom: 20px;
+      background: linear-gradient(135deg, #4f46e5 0%, #0ea5e9 100%);
+      color: #ffffff;
+      padding: 32px 36px;
     }
     h1 {
       margin: 0;
-      font-size: 28px;
+      font-size: 32px;
+      letter-spacing: 0.5px;
     }
     .contact {
-      margin-top: 6px;
+      margin-top: 8px;
       font-size: 14px;
-      color: #555;
+      color: #e0f2fe;
+    }
+    .content {
+      padding: 24px 36px 36px;
     }
     h2 {
-      font-size: 16px;
+      font-size: 15px;
       text-transform: uppercase;
-      letter-spacing: 0.5px;
-      border-bottom: 1px solid #ccc;
-      padding-bottom: 4px;
+      letter-spacing: 1px;
+      color: #4f46e5;
+      border-bottom: 2px solid #e0e7ff;
+      padding-bottom: 6px;
       margin-top: 24px;
     }
     .role-header {
       display: flex;
       justify-content: space-between;
-      font-weight: bold;
+      font-weight: 600;
+      color: #0f172a;
+      margin-top: 10px;
+    }
+    .date {
+      color: #0284c7;
+      font-size: 14px;
     }
     ul {
-      margin: 6px 0 14px 20px;
+      margin: 8px 0 16px 20px;
+    }
+    li::marker {
+      color: #0ea5e9;
     }
     .skills {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
+      gap: 10px;
       list-style: none;
       padding: 0;
+      margin-top: 12px;
     }
     .skills li {
-      background: #f2f2f2;
-      padding: 4px 10px;
-      border-radius: 4px;
-      font-size: 14px;
+      background: #e0f2fe;
+      color: #0369a1;
+      border: 1px solid #bae6fd;
+      font-weight: 600;
+      padding: 5px 14px;
+      border-radius: 20px;
+      font-size: 13px;
     }
     @media print {
       body {
         margin: 0;
         padding: 0;
+        background: #ffffff;
+      }
+      .container {
+        box-shadow: none;
+        border-radius: 0;
+      }
+      header {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
       }
     }
   </style>
 </head>
 <body>
-  <header>
-    <h1>Your Name</h1>
-    <div class="contact">
-      City, State &bull; +91 98765 43210 &bull; you@example.com &bull; https://linkedin.com
+  <div class="container">
+    <header>
+      <h1>Abhinav Koovarthanan</h1>
+      <div class="contact">
+        City, State &bull; +91 98765 43210 &bull; you@example.com &bull; https://linkedin.com
+      </div>
+    </header>
+
+    <div class="content">
+      <section>
+        <h2>Summary</h2>
+        <p>
+          Brief 1–2 line intro highlighting your target role, main strengths, and top outcome.
+        </p>
+      </section>
+
+      <section>
+        <h2>Experience</h2>
+        <div class="role-header">
+          <span>Job Title &mdash; Company Name</span>
+          <span class="date">Month Year &ndash; Present</span>
+        </div>
+        <ul>
+          <li>Key achievement or responsibility with a measurable result.</li>
+          <li>Second bullet covering tools, workflows, or collaboration.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <div class="role-header">
+          <span>Degree / Course &mdash; Institution Name</span>
+          <span class="date">Graduation Year</span>
+        </div>
+      </section>
+
+      <section>
+        <h2>Skills</h2>
+        <ul class="skills">
+          <li>Skill 1</li>
+          <li>Skill 2</li>
+          <li>Skill 3</li>
+          <li>Skill 4</li>
+        </ul>
+      </section>
     </div>
-  </header>
-
-  <section>
-    <h2>Summary</h2>
-    <p>
-      Brief 1–2 line intro highlighting your target role, main strengths, and top outcome.
-    </p>
-  </section>
-
-  <section>
-    <h2>Experience</h2>
-    <div class="role-header">
-      <span>Job Title &mdash; Company Name</span>
-      <span>Month Year &ndash; Present</span>
-    </div>
-    <ul>
-      <li>Key achievement or responsibility with a measurable result.</li>
-      <li>Second bullet covering tools, workflows, or collaboration.</li>
-    </ul>
-  </section>
-
-  <section>
-    <h2>Education</h2>
-    <div class="role-header">
-      <span>Degree / Course &mdash; Institution Name</span>
-      <span>Graduation Year</span>
-    </div>
-  </section>
-
-  <section>
-    <h2>Skills</h2>
-    <ul class="skills">
-      <li>Skill 1</li>
-      <li>Skill 2</li>
-      <li>Skill 3</li>
-      <li>Skill 4</li>
-    </ul>
-  </section>
+  </div>
 </body>
 </html>
